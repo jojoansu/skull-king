@@ -1,0 +1,8 @@
+**/node_modules
+server/dist
+server/public
+**/.state
+**/*.log
+.git
+.DS_Store
+.tools

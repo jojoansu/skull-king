@@ -1,0 +1,11 @@
+# Render Blueprint — free web service running the Skull King server.
+# In the Render dashboard: New + → Blueprint → pick this repo. Render reads
+# this file and provisions the service automatically.
+services:
+  - type: web
+    name: skull-king
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /healthz
+    autoDeploy: true

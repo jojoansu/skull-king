@@ -1,0 +1,20 @@
+node_modules/
+dist/
+server/public/
+.env
+certs/
+
+# runtime state snapshot
+.state/
+**/.state
+
+# logs
+*.log
+/tmp/*.log
+
+# local tooling / tunnels
+.tools/
+cloudflared
+
+# OS
+.DS_Store
